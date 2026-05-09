@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ローレバリッチ</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="focus-card" aria-labelledby="app-title">
+        <div class="top-line" aria-hidden="true"></div>
+        <p class="eyebrow">Low leverage Rich</p>
+        <h1 id="app-title">ローレバリッチ</h1>
+        <p id="todayQuote" class="quote" aria-live="polite">読み込み中...</p>
+        <div class="actions">
+          <button id="nextButton" type="button">他の言葉を見る</button>
+          <div class="coin-stack" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
